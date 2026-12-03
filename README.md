@@ -309,17 +309,20 @@ Real-time traffic violation detection with an automated **digital challan** syst
 
 <img src="./metrics/terminal.svg" width="100%" alt="Terminal-style summary of Ojas's GitHub activity, community and repositories" />
 
-<img src="./metrics/skyline.svg" width="100%" alt="Animated 3D skyline of this year's contributions" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Animated 3D graph of this year's contributions" />
+</picture>
 <sub>My contribution year, rendered as a city. Zoning permits pending.</sub>
 
 <table>
 <tr>
 <td width="50%" align="center"><img src="./metrics/isocalendar.svg" width="100%" alt="Isometric contribution calendar for the past year" /><br/><sub>Tall bars = productive days. Gaps = "researching".</sub></td>
-<td width="50%" align="center"><img src="./metrics/languages.svg" width="100%" alt="Most used and recently used languages" /><br/><sub>C# carries. Everyone else is on the bench.</sub></td>
+<td width="50%" align="center"><img src="./metrics/languages.svg" width="100%" alt="Most used languages" /><br/><sub>C# carries. Everyone else is on the bench.</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="./metrics/habits.svg" width="100%" alt="Coding habits: commit times, indentation style and weekday activity" /><br/><sub>Exhibit A, submitted to my sleep schedule's lawyer.</sub></td>
-<td width="50%" align="center"><img src="./metrics/achievements.svg" width="100%" alt="GitHub achievements" /><br/><sub>Participation trophies, but make them SVG.</sub></td>
+<td colspan="2" align="center"><img src="https://streak-stats.demolab.com?user=ojas2005&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak stats" /><br/><sub>Exhibit A, submitted to my sleep schedule's lawyer.</sub></td>
 </tr>
 </table>
 
