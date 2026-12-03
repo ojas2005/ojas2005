@@ -8,6 +8,8 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - "metrics/**"   # metrics bot commits daily; don't re-run the snake for each
 
 jobs:
   build:
