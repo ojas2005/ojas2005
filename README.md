@@ -2,20 +2,20 @@
 
 <div align="center">
 
-**Full-Stack .NET Developer · Microservices · Agentic AI · Professional Overthinker of Edge Cases**
+**Software Engineer · Agentic AI · Python & FastAPI · Professional Overthinker of Edge Cases**
 
 <a href="https://github.com/ojas2005">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=7AA2F7&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Ojas+%F0%9F%91%8B;Analyst+%40+Capgemini;I+write+C%23+so+your+servers+don't+cry;8+microservices.+1+developer.+0+regrets*;*some+regrets;Teaching+AI+agents+to+do+my+job+(shh);git+commit+-m+%22final_final_v2_REAL%22" alt="Typing intro: Hi, I'm Ojas. Analyst at Capgemini. I write C# so your servers don't cry. 8 microservices, 1 developer, 0 regrets (some regrets). Teaching AI agents to do my job." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=7AA2F7&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Ojas+%F0%9F%91%8B;Software+Engineer+%40+Capgemini;Building+AI+agents+with+Python+%2B+FastAPI;My+agents+have+agents+now;Bugs+I+can't+fix+are+features;git+commit+-m+%22final_final_v2_REAL%22" alt="Typing intro: Hi, I'm Ojas. Software Engineer at Capgemini. Building AI agents with Python and FastAPI. My agents have agents now. Bugs I can't fix are features." />
 </a>
 
-<img src="./assets/ojas-terminal.gif" width="100%" alt="Animated ASCII portrait of Ojas with a terminal boot sequence: Analyst at Capgemini, Full-Stack .NET Developer, curiosity initialized, coffee dependency resolved, work-life balance compiling." />
+<img src="./assets/ojas-terminal.gif" width="100%" alt="Animated ASCII portrait of Ojas with a terminal boot sequence: Software Engineer at Capgemini, Python, FastAPI and AI agents, curiosity initialized, coffee dependency resolved, work-life balance compiling." />
 
 <sub>The portrait is made of actual characters. The character development is still in progress.</sub><br/>
 <sub><a href="./assets/ojas-terminal-static.png">Still version</a> · <a href="./assets/ojas-portrait.txt">Inspect the ASCII</a></sub>
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ojas-tiwari-122402253)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ojas-was-taken/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF7A00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-website-main-lac.vercel.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiwariojas578@gmail.com)
 [![GitHub](https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ojas2005)
@@ -36,32 +36,32 @@
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 ## whoami
 
-*Software engineer. Part-time distributed-systems therapist. Full-time "one last commit" enthusiast.*
+*Software engineer. Part-time agent wrangler. Full-time "one last commit" enthusiast.*
 
 <img align="right" width="330" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Animated developer at a desk" />
 
-```csharp
-public sealed class Ojas : IDeveloper, ICoffeeConsumer
-{
-    public string   Role      => "Analyst @ Capgemini";
-    public string   Location  => "Navi Mumbai, India";
-    public string[] Stack     => ["C#", ".NET 8", "Azure", "React", "Angular"];
-    public string   Learning  => "LangGraph • Agentic AI • System Design";
-    public string   Motto     => "Ship it clean, scale it later, but design for later.";
+```python
+@dataclass(frozen=True)  # immutable, unlike my sleep schedule
+class Ojas(SoftwareEngineer):
+    role: str          = "Software Engineer @ Capgemini"
+    focus: tuple       = ("AI agents", "agentic workflows", "architecture design")
+    stack: tuple       = ("Python", "FastAPI", "LangGraph", "Azure OpenAI", "C# / .NET")
+    based_in: str      = "Etawah, Uttar Pradesh, India"
+    certified_by: tuple = ("Anthropic", "GitHub", "Microsoft")
+    motto: str         = "Bugs I fix are fixes; bugs I can't are features."
 
-    public bool IsDone        => false;   // 90% done since Tuesday
-    public int  OpenTabs      => int.MaxValue;
-    public TimeSpan Sleep     => throw new NotImplementedException();
-}
+    def debug(self, bug):
+        return llm.explain(bug)  # let the AI explain my own bugs back to me
 ```
 
-**Full-Stack .NET Developer** building production-grade **microservices** and **AI-powered** apps.
-B.Tech CS from **GLA University** (2026), now shipping industrial full-stack projects at **Capgemini**.
+Hi, I'm Ojas: a B.Tech CS graduate from **GLA University** and a **Software Engineer focused on Agentic AI at Capgemini**.
+I build with **Python** and **FastAPI**, focusing on AI agents, agentic workflows and architecture design.
 
-- 🔭 Building an **Intelligent Recruitment Assistant**: .NET + Azure AI, five agents, zero coffee breaks
-- 🌱 Deep-diving into **Agentic AI**: LangGraph, multi-agent orchestration, RAG
-- ⚡ Obsessed with **clean architecture**, message-driven systems and sub-100ms APIs
-- 💬 Ask me about **ASP.NET Core, EF Core, RabbitMQ, Azure**, or why your migration has 47 files
+- 🤖 Building **AI agents and agentic workflows**: LLMs + tools + retrieval with LangChain, LangGraph, Azure OpenAI and RAG
+- ⚡ Writing **Python + FastAPI** services that plug agents into real application workflows
+- 🏗️ Designing the **architecture** around them, backed by a .NET microservices past I'm not ashamed of
+- 📜 Certified by **Anthropic, GitHub and Microsoft**. Powered by coffee and stack traces.
+- 💬 Ask me about **LangGraph, FastAPI, RAG**, or why your agent called the same tool 14 times
 
 <br clear="right"/>
 
@@ -72,14 +72,15 @@ B.Tech CS from **GLA University** (2026), now shipping industrial full-stack pro
 NAME                     READY   STATUS              RESTARTS   AGE
 brain-7f9c4d             1/1     Running             42         since boot
 coffee-daemon            1/1     Running             0          ∞
+ai-agents                5/5     Running             3          they multiply
 dotnet-skills            1/1     Running             0          4y
-side-projects            27/27   Running             0          too many
+side-projects            40/40   Running             0          too many
 motivation-svc           1/1     Running (Fridays)   3          7d
 sleep-scheduler          0/1     CrashLoopBackOff    1337       2y
 work-life-balance        0/1     Pending             0          since 2022
 ```
 
-<sub>`sleep-scheduler` logs say "one more feature". Investigation ongoing.</sub>
+<sub>`sleep-scheduler` logs say "one more feature". `ai-agents` logs say "I've delegated it to a sub-agent".</sub>
 
 </details>
 
@@ -112,32 +113,44 @@ These GIFs play twice, then stop. Your CPU did not sign up for a second job.
 *The part where "it works on my machine" has to become "it works on the client's machine."*
 
 <details open>
-<summary><b>🏢 Analyst · Capgemini &nbsp;·&nbsp; <i>Jul 2026 – Present</i></b></summary>
+<summary><b>🏢 Software Engineer · Capgemini &nbsp;·&nbsp; <i>Jul 2026 – Present</i></b></summary>
 
 <br/>
 
-> Full-stack development on industrial client projects. Real users. Real data. Real consequences for `DELETE` without `WHERE`.
+> I build AI agents for a living. None of them have asked for a raise yet.
 
-`C#` `.NET 8` `ASP.NET Core` `Azure` `SQL Server` `React` `Angular`
+`Python` `FastAPI` `LangChain` `LangGraph` `Azure OpenAI` `Azure AI Foundry` `Semantic Kernel` `RAG`
 
-- Building and maintaining full-stack features on enterprise industrial systems
-- Working across API, data and UI layers end-to-end
-- Continuously onboarding new technologies as project needs evolve
+- Building **Python services and FastAPI APIs** that connect AI agents, tools and application workflows
+- Developing **AI agents and agentic workflows**, with a focus on orchestration
+- Bringing together LLMs, tools and retrieval using LangChain, LangGraph, Azure OpenAI and RAG
+- Owning **backend integration and architecture design** for agentic AI systems
 
 </details>
 
 <details>
-<summary><b>🎓 .NET Developer Trainee · Capgemini &nbsp;·&nbsp; <i>Dec 2025 – Jun 2026</i></b></summary>
+<summary><b>🎓 Software Engineer Trainee · Capgemini &nbsp;·&nbsp; <i>Dec 2025 – Jun 2026</i></b></summary>
 
 <br/>
 
-`C#` `.NET 8` `EF Core 8` `PostgreSQL` `Docker` `RabbitMQ` `Redis` `Angular`
+`C#` `.NET 8` `ASP.NET Core` `EF Core 8` `Microservices` `Docker` `RabbitMQ` `Redis` `Azure`
 
-- Completed an intensive 5-month training + certification track (A4 .NET Developer)
-- Shipped **3 production-grade projects** deployed to Azure
-- Designed an **8-service microservices LMS** behind a YARP gateway
+- Completed intensive training in **ASP.NET Core, Entity Framework Core, microservices architecture** and cloud-integrated .NET solutions
+- Shipped **3 production-grade projects** deployed to Azure, including a **7-service microservices LMS** behind a YARP gateway
 - Cut development time **~30%** using AI tooling (Copilot, Claude). The other 70% was naming variables.
 - Implemented enterprise auth: **JWT + Google OAuth 2.0 + PBKDF2**
+
+</details>
+
+<details>
+<summary><b>🎮 Management Head · E-Sports Club, GLA University &nbsp;·&nbsp; <i>2024</i></b></summary>
+
+<br/>
+
+- Led the E-Sports Club: organised tournaments, coordinated campus events and grew the community
+- Co-organised tournaments in partnership with **Jio Games**
+
+> Herding five-stack egos turned out to be excellent preparation for microservices.
 
 </details>
 
@@ -146,113 +159,102 @@ These GIFs play twice, then stop. Your CPU did not sign up for a second job.
 <!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
 ## Featured projects
 
-*Things I built instead of closing browser tabs.*
+*Things I built instead of closing browser tabs. Full list on my [portfolio](https://portfolio-website-main-lac.vercel.app/myworks).*
 
 <details open>
-<summary><b>🎓 Learnify (EduLearn) · Microservices LMS &nbsp;<img src="https://img.shields.io/badge/LIVE-9ece6a?style=flat-square&labelColor=1a1b27" alt="Live" /></b></summary>
+<summary><b>🧠 EduQuiz · Agentic AI / EdTech &nbsp;<img src="https://img.shields.io/badge/PRIVATE%20REPO-414868?style=flat-square&labelColor=1a1b27" alt="Private repo" /></b></summary>
 
 <br/>
 
-<img align="right" width="270" src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" alt="Animated microservices illustration" />
+<img align="right" width="250" src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" alt="Animated systems illustration" />
 
-> Eight services. Because one place for a bug to hide was not enough.
+> Finds your skill gaps faster than relatives find your career gaps.
 
-**8 independent services**: Identity · Registration · Courses · Curriculum · Exams · Reviews · Tracking · Analytics
+An adaptive-learning MVP that turns questions into **guided learning paths, lessons and quizzes**. It tracks skill gaps, offers focused follow-up missions, and includes a mission tutor, saved progress and growth reports.
 
-```
-Backend:   .NET 8 · ASP.NET Core · EF Core 8
-Database:  MySQL (Pomelo provider), schema per service
-Gateway:   YARP reverse proxy, single public entry point
-Frontend:  React dashboards + Angular admin panel
-Auth:      ASP.NET Identity · JWT bearer · Google OAuth 2.0
-Tests:     NUnit + Moq · Dockerfile per service
-```
+`Python` `FastAPI` `React` `TypeScript` `LangChain` `LangGraph` `PostgreSQL` `Redis`
 
-- Schema-per-service ownership: no service reads another's tables (they're not that kind of friends)
-- Gateway is the only public surface, so topology can change without breaking clients
-- `Learnify.Core` holds contracts only; business rules stay in the service that owns them
-
-[![Backend](https://img.shields.io/badge/Backend-7aa2f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ojas2005/Learnify)
-[![Frontend](https://img.shields.io/badge/Frontend-bb9af7?style=for-the-badge&logo=react&logoColor=white)](https://github.com/ojas2005/LearnifyFrontend)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-9ece6a?style=for-the-badge&logo=vercel&logoColor=black)](https://learnify-frontend-ten-sable.vercel.app)
+<sub>The repo is private. The demo is available on request (and on good behaviour).</sub>
 
 <br clear="right"/>
 
 </details>
 
 <details>
-<summary><b>🤖 Intelligent Recruitment Assistant · AI Resume Pipeline &nbsp;<img src="https://img.shields.io/badge/IN%20PROGRESS-e0af68?style=flat-square&labelColor=1a1b27" alt="In progress" /></b></summary>
+<summary><b>🔄 API Contract Sync Agent · Python / Developer Tools</b></summary>
 
 <br/>
 
-> Five agents, one hiring pipeline. Finally, a group project where everyone does their part.
+> Because "the frontend broke" should not be how anyone finds out the backend changed.
 
-Multi-agent hiring platform that screens, scores and ranks candidates, and explains every recommendation.
+A **dependency-free CLI** that detects changes in FastAPI routes and Pydantic response models, **generates TypeScript interfaces** and identifies likely frontend consumers. It produces integration checklists and flags potentially breaking changes for review.
 
-```
-Backend:   .NET 9 · ASP.NET Core (Web API + MVC) · Clean Architecture
-Agents:    Semantic Kernel: Parser · Matching · Interview · Ranking · Reviewer
-AI:        Azure OpenAI (GPT-4o + embeddings) · Document Intelligence
-Grounding: RAG via Azure AI Search against approved hiring criteria
-Data:      Azure Cosmos DB · Blob Storage · Key Vault · Entra ID
-Tests:     xUnit, 37 tests, deterministic offline fallbacks
-```
+`Python` `AST` `FastAPI` `Pydantic` `TypeScript` `GitHub Actions`
 
-- Five specialised agents instead of one giant prompt, each with a single job
-- RAG grounds every evaluation in approved criteria, not model vibes
-- A reviewer agent checks fairness and consistency before results reach the recruiter
-- Full audit trail on every AI decision; core logic is Azure-independent and runs offline
+[![Repo](https://img.shields.io/badge/Repo-7aa2f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ojas2005/ApiSyncAgent)
 
 </details>
 
 <details>
-<summary><b>📐 QuantityMeasurementApp · N-Tier Unit Conversion API</b></summary>
+<summary><b>🗂️ Task Breakdown Agent · AI Agents / Planning</b></summary>
 
 <br/>
 
-```
-Backend:  .NET 8 · ASP.NET Core · EF Core · PostgreSQL
-Frontend: React.js
-Caching:  IMemoryCache
-```
+> Turns one vague feature request into forty precise tasks. Managers love it. Developers have notes.
 
-- Clean **N-Tier** split: Presentation → Business → Data Access → Database
-- Generic domain model handling **14+ unit types** without per-unit branching
-- Generic repository pattern · global exception middleware · Swagger UI
+Turns **feature specifications into actionable development plans**. A planning agent and a separate dependency-review agent produce tasks, acceptance criteria and implementation waves, with local checks for missing dependencies and cycles before export or optional **GitHub Issue publishing**.
 
-> Converts 14+ units. Still cannot convert "almost done" into an accurate ETA.
+`Python` `OpenAI Responses API` `Structured Outputs` `GitHub CLI`
 
-[![Backend](https://img.shields.io/badge/Backend-7aa2f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ojas2005/QuantityManagementApp)
-[![Frontend](https://img.shields.io/badge/Frontend-bb9af7?style=for-the-badge&logo=react&logoColor=white)](https://github.com/ojas2005/QuantityManagementApp_Frontend)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-9ece6a?style=for-the-badge&logo=render&logoColor=white)](https://quantitymanagementapp-frontend.onrender.com)
+[![Repo](https://img.shields.io/badge/Repo-7aa2f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ojas2005/TaskBreakdownAgent)
 
 </details>
 
 <details>
-<summary><b>🎮 Esports Collaboration Portal · MERN Platform</b></summary>
+<summary><b>💸 tokentab · Python / LLM Tooling</b></summary>
 
 <br/>
 
-`React.js` `Node.js` `Express.js` `MongoDB`
+> Tells you what that LLM call costs before your finance team does.
 
-> Teamwork, matchmaking and a REST API. The backend has fewer rage-quits than the players.
+A Python library for **estimating LLM call costs, enforcing budgets before requests** and recording provider-reported usage. Supports decorators, context managers and LangChain callbacks, with a dependency-free core and reports grouped by model or tag.
 
-Connects esports **players, organizers and sponsors** in one place: player profiles, event discovery, sponsorship forms, RESTful API and a mobile-first responsive UI.
+`Python` `OpenAI` `Anthropic` `Gemini` `LangChain`
+
+[![Repo](https://img.shields.io/badge/Repo-7aa2f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ojas2005/tokentab)
 
 </details>
 
 <details>
-<summary><b>🚦 Smart Traffic Management System &nbsp;<img src="https://img.shields.io/badge/AWARD%20WINNER-f7768e?style=flat-square&labelColor=1a1b27" alt="Award winner" /></b></summary>
+<summary><b>🏘️ Localll · Microservices / Hyperlocal</b></summary>
 
 <br/>
 
-`Raspberry Pi` `Python` `OpenCV` `IR Sensors` `Machine Learning`
+> Eleven microservices to deliver medicine to the next street. Distributed systems, hyperlocally.
 
-Real-time traffic violation detection with an automated **digital challan** system.
+A hyperlocal platform for **deliveries, medicines, local store orders and cyber-cafe services**. Its event-driven backend uses **eleven services with separate databases**, atomic delivery claims, manual payment verification and idempotent wallet settlement.
 
-> The only project of mine that can turn your bad decision into a fine.
+`Angular` `.NET 9` `PostgreSQL` `RabbitMQ` `MassTransit` `Redis` `YARP`
 
-🏆 **Winner, Government Science Exhibition, Mathura (2023)**
+[![Backend](https://img.shields.io/badge/Backend-7aa2f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ojas2005/Localllll)
+[![Frontend](https://img.shields.io/badge/Frontend-bb9af7?style=for-the-badge&logo=angular&logoColor=white)](https://github.com/ojas2005/Localll_Frontend)
+
+</details>
+
+<details>
+<summary><b>📦 More builds: ERP, PWA, agents, LMS and one award-winning traffic cop</b></summary>
+
+<br/>
+
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| 🏫 **GKMPS School ERP** | Four-tier backend, 12 modules (admissions, attendance, exams, fees, library, transport), RBAC, event-driven notifications, generated PDFs. *Attendance tracking for students. Mine is still pending.* | ASP.NET Core 9 · Angular · EF Core · TiDB · JWT · QuestPDF · Docker | [Backend](https://github.com/ojas2005/GKMPS-School-portal) · [Frontend](https://github.com/ojas2005/GKMPS-Frntend) |
+| 📶 **Shiksha Setu** | Offline-first PWA for rapid classroom assessments and teaching follow-up. Installs on desktop and mobile, stores data locally in IndexedDB, with reports and PDFs. *Works without internet. Unlike me.* | React · TypeScript · Vite · PWA · Dexie · IndexedDB · Recharts | [Live](https://shiksha-setu-main-two.vercel.app) |
+| 🤖 **Intelligent Recruitment Assistant** | Five Semantic Kernel agents parse resumes (Document Intelligence), match with RAG over Azure AI Search, write interview questions, then rank and review the shortlist. Clean Architecture, JWT + Entra ID, Key Vault, audit trail, 37 xUnit tests, 30-page technical report. *Finally, a group project where everyone does their part.* | .NET 9 · Semantic Kernel · Azure OpenAI · AI Search · Document Intelligence | [Repo](https://github.com/ojas2005/IntelligentRecruitmentAssistant) |
+| 🎓 **Learnify LMS** | 7 independently deployable ASP.NET Core Web API microservices behind a YARP gateway, QuestPDF certificates, MassTransit + RabbitMQ async queue. *Seven services, because one place for a bug to hide was not enough.* | .NET 8 · EF Core 8 · SQL Server · JWT · Redis · YARP | [Backend](https://github.com/ojas2005/Learnify) · [Frontend](https://github.com/ojas2005/LearnifyFrontend) · [Live](https://learnify-frontend-ten-sable.vercel.app) |
+| 📐 **QuantityMeasurementApp** | 4-layer N-tier API with a generic domain model and a C# extension-method conversion engine covering 14+ units; 5 REST endpoints. *Converts 14+ units. Still can't convert "almost done" into an ETA.* | .NET 8 · ASP.NET Core · EF Core · PostgreSQL · JWT · Google OAuth 2.0 | [Backend](https://github.com/ojas2005/QuantityManagementApp) · [Frontend](https://github.com/ojas2005/QuantityManagementApp_Frontend) · [Live](https://quantitymanagementapp-frontend.onrender.com) |
+| 🎮 **Esports Collaboration Portal** | Responsive site for a gaming organisation: achievements, players, events, and partnership forms for sponsors and players. *Fewer rage-quits than the players.* | React · Express · Node.js · MongoDB | none |
+| 🚦 **Smart Traffic Management System** 🏆 | IR sensors + OpenCV detect red-light violations, capture the vehicle and read the plate, then issue an automated digital challan. **Winner, Government Science Exhibition, Mathura (2023).** *The only project of mine that can fine you.* | Raspberry Pi · IoT · IR Sensor · OpenCV · ML | none |
 
 </details>
 
@@ -267,34 +269,36 @@ Real-time traffic violation detection with an automated **digital challan** syst
 
 **Languages & Backend**
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,java,python,js,c,nodejs,express&perline=8" alt="C#, .NET, Java, Python, JavaScript, C, Node.js, Express" />
+<img src="https://skillicons.dev/icons?i=py,cs,java,js,ts,fastapi,dotnet,nodejs,express&perline=9" alt="Python, C#, Java, JavaScript, TypeScript, FastAPI, .NET, Node.js, Express" />
 
-**Frontend & Databases**
+**Frontend & Data**
 
-<img src="https://skillicons.dev/icons?i=react,angular,html,css,mongodb,postgres,redis&perline=8" alt="React, Angular, HTML, CSS, MongoDB, PostgreSQL, Redis" />
+<img src="https://skillicons.dev/icons?i=react,angular,html,css,postgres,mongodb,redis&perline=9" alt="React, Angular, HTML, CSS, PostgreSQL, MongoDB, Redis" />
 
-**Cloud & DevOps**
+**Cloud, DevOps & IoT**
 
-<img src="https://skillicons.dev/icons?i=azure,docker,rabbitmq,git,github,vscode,visualstudio,postman&perline=8" alt="Azure, Docker, RabbitMQ, Git, GitHub, VS Code, Visual Studio, Postman" />
+<img src="https://skillicons.dev/icons?i=azure,docker,rabbitmq,git,github,linux,raspberrypi,arduino&perline=9" alt="Azure, Docker, RabbitMQ, Git, GitHub, Linux, Raspberry Pi, Arduino" />
 
 <sub>CSS is listed for completeness, not confidence.</sub>
 
 </div>
 
 <details>
-<summary><b>🧩 Architecture, Patterns & AI Tooling</b></summary>
+<summary><b>🧩 AI, Architecture & Everything Else</b></summary>
 
 <br/>
 
 | Area | What I work with |
 |---|---|
-| **Architecture** | Microservices · N-Tier · Event-Driven · Clean Architecture |
-| **API** | REST design · API Gateways (YARP) · Swagger/OpenAPI · Versioning |
-| **Messaging** | RabbitMQ · MassTransit · Pub/Sub choreography |
-| **Security** | JWT · OAuth 2.0 · PBKDF2 · Role-based authorization |
-| **Data** | SQL Server · PostgreSQL · MongoDB · Redis · Query optimization |
-| **AI / GenAI** | LangChain · LangGraph · Azure AI Foundry · RAG · Embeddings |
-| **Dev Tools** | GitHub Copilot · Claude · Docker · Postman · Git |
+| **Agentic AI** | LangChain · LangGraph · Semantic Kernel · Azure OpenAI · Azure AI Foundry · OpenAI Responses API · Structured Outputs |
+| **Retrieval** | RAG · Azure AI Search · Embeddings · Document Intelligence |
+| **Python backend** | FastAPI · Pydantic · REST APIs · AST-based tooling |
+| **Architecture** | Agentic system design · Microservices · Event-driven · Clean Architecture · N-Tier |
+| **Messaging & Gateways** | RabbitMQ · MassTransit · YARP |
+| **Security** | JWT · OAuth 2.0 · Entra ID · Key Vault · PBKDF2 · RBAC |
+| **Data** | SQL Server · PostgreSQL · MongoDB · Redis · TiDB · Azure Blob Storage |
+| **IoT** | ThingWorx · Node-RED · MQTT · Arduino · Raspberry Pi · OpenCV |
+| **AI pair programmers** | Claude · ChatGPT · GitHub Copilot (they review my code; I review their confidence) |
 
 </details>
 
@@ -345,8 +349,9 @@ Real-time traffic violation detection with an automated **digital challan** syst
 
 *Yes, I collect certifications. No, they do not make CSS center itself.*
 
-**🎓 B.Tech, Computer Science** · GLA University, Mathura *(Graduated May 2026)*
-*Focus: Full-Stack Development · Cloud Computing · AI/ML*
+**🎓 B.Tech, Computer Science & Engineering** · GLA University, Mathura · *2022 – 2026* · CGPA 7.27
+
+Algorithms, data structures, operating systems, databases, networks, system design and software engineering, with hands-on machine learning, IoT and cloud computing along the way.
 
 <details open>
 <summary><b>📜 Certifications</b></summary>
@@ -355,10 +360,12 @@ Real-time traffic violation detection with an automated **digital challan** syst
 
 | Certification | Organization | Date |
 |---|---|---|
+| GitHub Certified: Agentic AI Developer (GH-600) | GitHub · Microsoft | Oct 2026 |
 | Claude Certified Architect - Foundations | Anthropic | Sep 2026 |
 | Claude Certified Associate - Foundations | Anthropic | Sep 2026 |
 | Claude Certified Developer - Foundations | Anthropic | Sep 2026 |
-| Azure Fundamentals | Microsoft | Jul 2026 |
+| Capgemini Exceller Edge Fellowship | Capgemini | 2026 |
+| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | Jul 2026 |
 | ML for IIoT · IIoT Communication · Smart Industrial Connectivity · Data Science · Intro to IoT | GLA University | Feb 2025 |
 
 </details>
@@ -369,7 +376,7 @@ Real-time traffic violation detection with an automated **digital challan** syst
 <br/>
 
 - 🥇 **Government Science Exhibition Winner**, Mathura 2023, for the Smart Traffic Management System
-- 🎮 **Esports Player and Event Organizer**: won many esports events and co-organized tournaments in partnership with **Jio Games**. My K/D ratio is better than my sleep ratio.
+- 🎮 **Management Head, E-Sports Club (GLA University)**: won many esports events and co-organised tournaments with **Jio Games**. My K/D ratio is better than my sleep ratio.
 
 </details>
 
@@ -384,12 +391,15 @@ Real-time traffic violation detection with an automated **digital challan** syst
 
 **Always open to:**
 
-- 💼 Full-stack .NET & cloud opportunities
-- 🤝 Collaboration on microservices or Agentic AI projects
+- 💼 Agentic AI, Python & FastAPI engineering roles
+- 🤝 Collaboration on AI agents, developer tools or microservices
 - 🧠 Mentoring, knowledge sharing and good architecture arguments (tabs vs spaces is not one)
 
 [![Email](https://img.shields.io/badge/tiwariojas578@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiwariojas578@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ojas-tiwari-122402253)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ojas-was-taken/)
+[![Chess](https://img.shields.io/badge/Challenge%20me%20at%20chess-769656?style=for-the-badge&logo=chessdotcom&logoColor=white)](https://portfolio-website-main-lac.vercel.app/play)
+
+<sub>The chess board is on my portfolio. Losing to me is optional but statistically likely.</sub>
 
 <br clear="right"/>
 
